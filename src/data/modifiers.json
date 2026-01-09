@@ -1,0 +1,1520 @@
+[
+  {
+    "name": "Acc. Coils (Sleeper)",
+    "category": "Perk",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Accelerated Coils",
+    "category": "Trait",
+    "bodyMult": 0.98,
+    "critMult": 0.98
+  },
+  {
+    "name": "Accelerated Heatsink",
+    "category": "Intrinsic",
+    "bodyMult": 0.98,
+    "critMult": 0.98
+  },
+  {
+    "name": "Adagio",
+    "category": "Trait",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Adagio (Bow)",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Adagio (Fusion/LFR)",
+    "category": "Trait",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Adagio (Shotgun)",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Adrenaline Junkie x1",
+    "category": "Trait",
+    "bodyMult": 1.067,
+    "critMult": 1.067
+  },
+  {
+    "name": "Adrenaline Junkie x2",
+    "category": "Trait",
+    "bodyMult": 1.133,
+    "critMult": 1.133
+  },
+  {
+    "name": "Adrenaline Junkie x3",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Adrenaline Junkie x4",
+    "category": "Trait",
+    "bodyMult": 1.266,
+    "critMult": 1.266
+  },
+  {
+    "name": "Adrenaline Junkie x5",
+    "category": "Trait",
+    "bodyMult": 1.333,
+    "critMult": 1.333
+  },
+  {
+    "name": "Aggregate Charge x1",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Aggregate Charge x2",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Aggregate Charge x3",
+    "category": "Trait",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Aggregate Charge+ x1",
+    "category": "Trait",
+    "bodyMult": 1.11,
+    "critMult": 1.11
+  },
+  {
+    "name": "Aggregate Charge+ x2",
+    "category": "Trait",
+    "bodyMult": 1.22,
+    "critMult": 1.22
+  },
+  {
+    "name": "Aggregate Charge+ x3",
+    "category": "Trait",
+    "bodyMult": 1.33,
+    "critMult": 1.33
+  },
+  {
+    "name": "Aggressive Shotgun (on-kill)",
+    "category": "Intrinsic",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "All At Once (ADS)",
+    "category": "Intrinsic",
+    "bodyMult": 1.0,
+    "critMult": 2.0
+  },
+  {
+    "name": "All At Once (Hip-fire)",
+    "category": "Intrinsic",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "All-Star",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Ambush",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Ambush+",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Arc Conductor",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Archer's Gambit",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Archer's Tempo",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Assault Mag",
+    "category": "Intrinsic",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Backup Plan",
+    "category": "Trait",
+    "bodyMult": 0.8,
+    "critMult": 0.8
+  },
+  {
+    "name": "Banner of War",
+    "category": "Melee",
+    "bodyMult": 1.25,
+    "critMult": 1.25
+  },
+  {
+    "name": "Big Game Hunter x1",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Big Game Hunter x2",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Big Game Hunter x3",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Binary Orbit",
+    "category": "Trait",
+    "bodyMult": 1.25,
+    "critMult": 1.25
+  },
+  {
+    "name": "Black Hole",
+    "category": "Intrinsic",
+    "bodyMult": 1.3529,
+    "critMult": 1.3529
+  },
+  {
+    "name": "Blunt Execution Rounds",
+    "category": "Trait",
+    "bodyMult": 2.0,
+    "critMult": 2.0
+  },
+  {
+    "name": "Business Time (Max RPM)",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Calculated Balance",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Cascade Point",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Cascade Point (MG/SMG)",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Chaos Reshaped x1",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Chaos Reshaped x2",
+    "category": "Trait",
+    "bodyMult": 1.35,
+    "critMult": 1.35
+  },
+  {
+    "name": "Charge Accelerant",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Circle of Life",
+    "category": "Trait",
+    "bodyMult": 1.125,
+    "critMult": 1.125
+  },
+  {
+    "name": "Close to Melee",
+    "category": "Melee",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Collective Action",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Controlled Burst",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Cornered",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Cranial Spike x5",
+    "category": "Trait",
+    "bodyMult": 1.15,
+    "critMult": 1.15
+  },
+  {
+    "name": "Dark-Forged Trigger",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Deconstruction",
+    "category": "Trait",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Desperado",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Desperate Measures x1",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Desperate Measures x2",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Desperate Measures x3",
+    "category": "Trait",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Desperation",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Dragon's Vengeance",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Elemental Honing (Kinetic) x1",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Elemental Honing (Kinetic) x2",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Elemental Honing (Kinetic) x3",
+    "category": "Trait",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Elemental Honing (Kinetic) x4",
+    "category": "Trait",
+    "bodyMult": 1.35,
+    "critMult": 1.35
+  },
+  {
+    "name": "Elemental Honing (Kinetic) x5",
+    "category": "Trait",
+    "bodyMult": 1.4,
+    "critMult": 1.4
+  },
+  {
+    "name": "Elemental Honing x1",
+    "category": "Trait",
+    "bodyMult": 1.0125,
+    "critMult": 1.0125
+  },
+  {
+    "name": "Elemental Honing x2",
+    "category": "Trait",
+    "bodyMult": 1.05,
+    "critMult": 1.05
+  },
+  {
+    "name": "Elemental Honing x3",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Elemental Honing x4",
+    "category": "Trait",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Elemental Honing x5",
+    "category": "Trait",
+    "bodyMult": 1.35,
+    "critMult": 1.35
+  },
+  {
+    "name": "Fan Fire",
+    "category": "Intrinsic",
+    "bodyMult": 1.0,
+    "critMult": 1.0332
+  },
+  {
+    "name": "Firing Line",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.2
+  },
+  {
+    "name": "First Glance",
+    "category": "Trait",
+    "bodyMult": 1.325,
+    "critMult": 1.325
+  },
+  {
+    "name": "Focused Fire",
+    "category": "Intrinsic",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Focused Fury",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Frame of Reference x1",
+    "category": "Trait",
+    "bodyMult": 1.0145,
+    "critMult": 1.0145
+  },
+  {
+    "name": "Frame of Reference x2",
+    "category": "Trait",
+    "bodyMult": 1.028,
+    "critMult": 1.028
+  },
+  {
+    "name": "Frame of Reference x3",
+    "category": "Trait",
+    "bodyMult": 1.042,
+    "critMult": 1.042
+  },
+  {
+    "name": "Frame of Reference x4",
+    "category": "Trait",
+    "bodyMult": 1.056,
+    "critMult": 1.056
+  },
+  {
+    "name": "Frame of Reference x5",
+    "category": "Trait",
+    "bodyMult": 1.07,
+    "critMult": 1.07
+  },
+  {
+    "name": "Frenzy",
+    "category": "Trait",
+    "bodyMult": 1.15,
+    "critMult": 1.15
+  },
+  {
+    "name": "Full Auto Trigger System (Shotgun)",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Full Choke (Hand Cannon)",
+    "category": "Intrinsic",
+    "bodyMult": 1.0,
+    "critMult": 0.8699
+  },
+  {
+    "name": "Full Choke (Shotgun)",
+    "category": "Intrinsic",
+    "bodyMult": 1.0,
+    "critMult": 0.9115
+  },
+  {
+    "name": "Goldern Tricorn",
+    "category": "Trait",
+    "bodyMult": 1.15,
+    "critMult": 1.15
+  },
+  {
+    "name": "Goldern Tricorn x2",
+    "category": "Trait",
+    "bodyMult": 1.5,
+    "critMult": 1.5
+  },
+  {
+    "name": "Gutshot Straight",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.0
+  },
+  {
+    "name": "Gutshot Straight (Pulse/Sidearm/SMG/Trace)",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.0
+  },
+  {
+    "name": "Harmony",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Harsh Refraction (Exotic)",
+    "category": "Trait",
+    "bodyMult": 1.35,
+    "critMult": 1.35
+  },
+  {
+    "name": "Harsh Refraction (Microcosm)",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Compression Chamber",
+    "category": "Intrinsic",
+    "bodyMult": 8.0,
+    "critMult": 12.6726
+  },
+  {
+    "name": "High Ground x1",
+    "category": "Trait",
+    "bodyMult": 1.05,
+    "critMult": 1.05
+  },
+  {
+    "name": "High Ground x2",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "High Ground x3",
+    "category": "Trait",
+    "bodyMult": 1.15,
+    "critMult": 1.15
+  },
+  {
+    "name": "Honed Edge x2",
+    "category": "Trait",
+    "bodyMult": 1.2018,
+    "critMult": 1.8117
+  },
+  {
+    "name": "Honed Edge x3",
+    "category": "Trait",
+    "bodyMult": 1.4454,
+    "critMult": 2.572
+  },
+  {
+    "name": "Honed Edge x4",
+    "category": "Trait",
+    "bodyMult": 2.6514,
+    "critMult": 4.718
+  },
+  {
+    "name": "Ignition Trigger",
+    "category": "Intrinsic",
+    "bodyMult": 1.5,
+    "critMult": 1.5
+  },
+  {
+    "name": "Impetus",
+    "category": "Trait",
+    "bodyMult": 1.5,
+    "critMult": 1.5
+  },
+  {
+    "name": "Inverse Relationship x1",
+    "category": "Intrinsic",
+    "bodyMult": 1.02,
+    "critMult": 1.02
+  },
+  {
+    "name": "Inverse Relationship x2",
+    "category": "Intrinsic",
+    "bodyMult": 1.04,
+    "critMult": 1.04
+  },
+  {
+    "name": "Inverse Relationship x3",
+    "category": "Intrinsic",
+    "bodyMult": 1.06,
+    "critMult": 1.06
+  },
+  {
+    "name": "Ionic Return",
+    "category": "Trait",
+    "bodyMult": 1.15,
+    "critMult": 1.369
+  },
+  {
+    "name": "Kickstart",
+    "category": "Trait",
+    "bodyMult": 1.15,
+    "critMult": 1.15
+  },
+  {
+    "name": "Kill Clip",
+    "category": "Trait",
+    "bodyMult": 1.25,
+    "critMult": 1.25
+  },
+  {
+    "name": "Killing Tally x1",
+    "category": "Trait",
+    "bodyMult": 1.05,
+    "critMult": 1.05
+  },
+  {
+    "name": "Killing Tally x2",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Killing Tally x3",
+    "category": "Trait",
+    "bodyMult": 1.15,
+    "critMult": 1.15
+  },
+  {
+    "name": "Langrangian Sight",
+    "category": "Trait",
+    "bodyMult": 1.875,
+    "critMult": 1.4991
+  },
+  {
+    "name": "Liquid Coils",
+    "category": "Trait",
+    "bodyMult": 1.02,
+    "critMult": 1.02
+  },
+  {
+    "name": "Magnificent Howl",
+    "category": "Trait",
+    "bodyMult": 1.5,
+    "critMult": 1.5
+  },
+  {
+    "name": "Magnificent Howl+",
+    "category": "Trait",
+    "bodyMult": 1.55,
+    "critMult": 1.55
+  },
+  {
+    "name": "Master of Arms x1",
+    "category": "Trait",
+    "bodyMult": 1.15,
+    "critMult": 1.15
+  },
+  {
+    "name": "Master of Arms x2",
+    "category": "Trait",
+    "bodyMult": 1.25,
+    "critMult": 1.25
+  },
+  {
+    "name": "Max Damage",
+    "category": "Intrinsic",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Medium Power",
+    "category": "Intrinsic",
+    "bodyMult": 1.062,
+    "critMult": 1.062
+  },
+  {
+    "name": "Memento Mori",
+    "category": "Trait",
+    "bodyMult": 1.29,
+    "critMult": 1.29
+  },
+  {
+    "name": "Multikill Clip x1",
+    "category": "Trait",
+    "bodyMult": 1.17,
+    "critMult": 1.17
+  },
+  {
+    "name": "Multikill Clip x2",
+    "category": "Trait",
+    "bodyMult": 1.33,
+    "critMult": 1.33
+  },
+  {
+    "name": "Multikill Clip x3",
+    "category": "Trait",
+    "bodyMult": 1.5,
+    "critMult": 1.5
+  },
+  {
+    "name": "Nightsworn Sight",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.15
+  },
+  {
+    "name": "No Backpack",
+    "category": "Intrinsic",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "On Black Wings x1",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.2346
+  },
+  {
+    "name": "On Black Wings x2",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.3911
+  },
+  {
+    "name": "On Black Wings x3",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.5475
+  },
+  {
+    "name": "One for All",
+    "category": "Trait",
+    "bodyMult": 1.35,
+    "critMult": 1.35
+  },
+  {
+    "name": "One for Thrall",
+    "category": "Trait",
+    "bodyMult": 1.35,
+    "critMult": 1.35
+  },
+  {
+    "name": "Onslaught x1",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Onslaught x2",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Onslaught x3",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Overcharged Rounds",
+    "category": "Trait",
+    "bodyMult": 1.75,
+    "critMult": 1.75
+  },
+  {
+    "name": "Overclocked Heatsink",
+    "category": "Intrinsic",
+    "bodyMult": 1.02,
+    "critMult": 1.02
+  },
+  {
+    "name": "Panoptic Tessellation",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Paracausal Affinity",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Paracausal Imbuement",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Paracausal x1",
+    "category": "Trait",
+    "bodyMult": 1.302,
+    "critMult": 1.302
+  },
+  {
+    "name": "Paracausal x2",
+    "category": "Trait",
+    "bodyMult": 1.332,
+    "critMult": 1.332
+  },
+  {
+    "name": "Paracausal x3",
+    "category": "Trait",
+    "bodyMult": 1.462,
+    "critMult": 1.462
+  },
+  {
+    "name": "Paracausal x4",
+    "category": "Trait",
+    "bodyMult": 1.812,
+    "critMult": 1.812
+  },
+  {
+    "name": "Paracausal x5",
+    "category": "Trait",
+    "bodyMult": 2.55,
+    "critMult": 2.55
+  },
+  {
+    "name": "Paracausal x6",
+    "category": "Trait",
+    "bodyMult": 3.892,
+    "critMult": 3.892
+  },
+  {
+    "name": "Paracausal x7",
+    "category": "Trait",
+    "bodyMult": 6.101,
+    "critMult": 6.101
+  },
+  {
+    "name": "Peerless Edge",
+    "category": "Intrinsic",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Perpetual Loophole",
+    "category": "Melee",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Phase Converter (vs Arc debuff)",
+    "category": "Trait",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Rampage x1",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Rampage x2",
+    "category": "Trait",
+    "bodyMult": 1.21,
+    "critMult": 1.21
+  },
+  {
+    "name": "Rampage x3",
+    "category": "Trait",
+    "bodyMult": 1.331,
+    "critMult": 1.331
+  },
+  {
+    "name": "Ravenous Beast",
+    "category": "Trait",
+    "bodyMult": 2.175,
+    "critMult": 1.2515
+  },
+  {
+    "name": "Reaper's Tithe x2",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Reaper's Tithe x3",
+    "category": "Trait",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Reaper's Tithe x4",
+    "category": "Trait",
+    "bodyMult": 1.4,
+    "critMult": 1.4
+  },
+  {
+    "name": "Recombination x01",
+    "category": "Trait",
+    "bodyMult": 1.05,
+    "critMult": 1.05
+  },
+  {
+    "name": "Recombination x02",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Recombination x03",
+    "category": "Trait",
+    "bodyMult": 1.15,
+    "critMult": 1.15
+  },
+  {
+    "name": "Recombination x04",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Recombination x05",
+    "category": "Trait",
+    "bodyMult": 1.25,
+    "critMult": 1.25
+  },
+  {
+    "name": "Recombination x06",
+    "category": "Trait",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Recombination x07",
+    "category": "Trait",
+    "bodyMult": 1.35,
+    "critMult": 1.35
+  },
+  {
+    "name": "Recombination x08",
+    "category": "Trait",
+    "bodyMult": 1.4,
+    "critMult": 1.4
+  },
+  {
+    "name": "Recombination x09",
+    "category": "Trait",
+    "bodyMult": 1.45,
+    "critMult": 1.45
+  },
+  {
+    "name": "Recombination x10",
+    "category": "Trait",
+    "bodyMult": 1.5,
+    "critMult": 1.5
+  },
+  {
+    "name": "Recombination+ x1",
+    "category": "Trait",
+    "bodyMult": 1.0625,
+    "critMult": 1.0625
+  },
+  {
+    "name": "Recombination+ x2",
+    "category": "Trait",
+    "bodyMult": 1.125,
+    "critMult": 1.125
+  },
+  {
+    "name": "Recombination+ x3",
+    "category": "Trait",
+    "bodyMult": 1.1875,
+    "critMult": 1.1875
+  },
+  {
+    "name": "Recombination+ x4",
+    "category": "Trait",
+    "bodyMult": 1.25,
+    "critMult": 1.25
+  },
+  {
+    "name": "Recombination+ x5",
+    "category": "Trait",
+    "bodyMult": 1.3125,
+    "critMult": 1.3125
+  },
+  {
+    "name": "Recombination+ x6",
+    "category": "Trait",
+    "bodyMult": 1.375,
+    "critMult": 1.375
+  },
+  {
+    "name": "Recombination+ x7",
+    "category": "Trait",
+    "bodyMult": 1.4375,
+    "critMult": 1.4375
+  },
+  {
+    "name": "Recombination+ x8",
+    "category": "Trait",
+    "bodyMult": 1.5,
+    "critMult": 1.5
+  },
+  {
+    "name": "Release the Wolves",
+    "category": "Intrinsic",
+    "bodyMult": 1.9,
+    "critMult": 1.3487
+  },
+  {
+    "name": "Reservoir Burst",
+    "category": "Trait",
+    "bodyMult": 1.25,
+    "critMult": 1.25
+  },
+  {
+    "name": "Reservoir Burst+",
+    "category": "Trait",
+    "bodyMult": 1.275,
+    "critMult": 1.275
+  },
+  {
+    "name": "Ride The Bull x1",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Ride The Bull x2",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Roadborne",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.22
+  },
+  {
+    "name": "Runneth Over x1 (Fusion/LFR)",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Runneth Over x2 (Fusion/LFR)",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Runneth Over x3 (Fusion/LFR)",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Runneth Over x4 (Fusion/LFR)",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Runneth Over x5 (Fusion/LFR)",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Saint's Fury",
+    "category": "Trait",
+    "bodyMult": 1.45,
+    "critMult": 1.45
+  },
+  {
+    "name": "Silkbound Slayer",
+    "category": "Trait",
+    "bodyMult": 1,
+    "critMult": 1.2
+  },
+  {
+    "name": "Spindle x1",
+    "category": "Intrinsic",
+    "bodyMult": 1.02,
+    "critMult": 1.02
+  },
+  {
+    "name": "Spindle x2",
+    "category": "Intrinsic",
+    "bodyMult": 1.04,
+    "critMult": 1.04
+  },
+  {
+    "name": "Spindle x3",
+    "category": "Intrinsic",
+    "bodyMult": 1.06,
+    "critMult": 1.06
+  },
+  {
+    "name": "Spindle x4",
+    "category": "Intrinsic",
+    "bodyMult": 1.08,
+    "critMult": 1.08
+  },
+  {
+    "name": "Spindle x5",
+    "category": "Intrinsic",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Spindle x6",
+    "category": "Intrinsic",
+    "bodyMult": 1.12,
+    "critMult": 1.12
+  },
+  {
+    "name": "Spindle x7",
+    "category": "Intrinsic",
+    "bodyMult": 1.14,
+    "critMult": 1.14
+  },
+  {
+    "name": "Spindle x8",
+    "category": "Intrinsic",
+    "bodyMult": 1.16,
+    "critMult": 1.16
+  },
+  {
+    "name": "Spindle x9",
+    "category": "Intrinsic",
+    "bodyMult": 1.18,
+    "critMult": 1.18
+  },
+  {
+    "name": "String of Curses x1",
+    "category": "Trait",
+    "bodyMult": 1.12,
+    "critMult": 1.12
+  },
+  {
+    "name": "String of Curses x2",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "String of Curses x3",
+    "category": "Trait",
+    "bodyMult": 1.32,
+    "critMult": 1.32
+  },
+  {
+    "name": "String of Curses x4",
+    "category": "Trait",
+    "bodyMult": 1.4,
+    "critMult": 1.4
+  },
+  {
+    "name": "String of Curses x5",
+    "category": "Trait",
+    "bodyMult": 1.52,
+    "critMult": 1.52
+  },
+  {
+    "name": "String Theory",
+    "category": "Intrinsic",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Successful Warmup",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Sundering",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.0
+  },
+  {
+    "name": "Supercharged Battery",
+    "category": "Trait",
+    "bodyMult": 1.124,
+    "critMult": 1.124
+  },
+  {
+    "name": "Surrounded",
+    "category": "Trait",
+    "bodyMult": 1.4,
+    "critMult": 1.4
+  },
+  {
+    "name": "Surrounded+",
+    "category": "Trait",
+    "bodyMult": 1.47,
+    "critMult": 1.47
+  },
+  {
+    "name": "Swashbucker x1",
+    "category": "Trait",
+    "bodyMult": 1.0667,
+    "critMult": 1.0667
+  },
+  {
+    "name": "Swashbucker x2",
+    "category": "Trait",
+    "bodyMult": 1.1333,
+    "critMult": 1.1333
+  },
+  {
+    "name": "Swashbucker x3",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Swashbucker x4",
+    "category": "Trait",
+    "bodyMult": 1.2667,
+    "critMult": 1.2667
+  },
+  {
+    "name": "Swashbucker x5",
+    "category": "Trait",
+    "bodyMult": 1.3333,
+    "critMult": 1.3333
+  },
+  {
+    "name": "Sword Logic x2",
+    "category": "Trait",
+    "bodyMult": 1.15,
+    "critMult": 1.15
+  },
+  {
+    "name": "Sword Logic x4",
+    "category": "Trait",
+    "bodyMult": 1.5,
+    "critMult": 1.5
+  },
+  {
+    "name": "Synthoceps",
+    "category": "Melee",
+    "bodyMult": 2.0,
+    "critMult": 2.0
+  },
+  {
+    "name": "Tempest Cascade",
+    "category": "Trait",
+    "bodyMult": 1.07,
+    "critMult": 1.07
+  },
+  {
+    "name": "Temporal Unlimiter",
+    "category": "Intrinsic",
+    "bodyMult": 7.0,
+    "critMult": 1
+  },
+  {
+    "name": "Tenacity x01",
+    "category": "Trait",
+    "bodyMult": 1.005,
+    "critMult": 1.005
+  },
+  {
+    "name": "Tenacity x02",
+    "category": "Trait",
+    "bodyMult": 1.01,
+    "critMult": 1.01
+  },
+  {
+    "name": "Tenacity x03",
+    "category": "Trait",
+    "bodyMult": 1.015,
+    "critMult": 1.015
+  },
+  {
+    "name": "Tenacity x04",
+    "category": "Trait",
+    "bodyMult": 1.02,
+    "critMult": 1.02
+  },
+  {
+    "name": "Tenacity x05",
+    "category": "Trait",
+    "bodyMult": 1.025,
+    "critMult": 1.025
+  },
+  {
+    "name": "Tenacity x06",
+    "category": "Trait",
+    "bodyMult": 1.03,
+    "critMult": 1.03
+  },
+  {
+    "name": "Tenacity x07",
+    "category": "Trait",
+    "bodyMult": 1.035,
+    "critMult": 1.035
+  },
+  {
+    "name": "Tenacity x08",
+    "category": "Trait",
+    "bodyMult": 1.04,
+    "critMult": 1.04
+  },
+  {
+    "name": "Tenacity x09",
+    "category": "Trait",
+    "bodyMult": 1.045,
+    "critMult": 1.045
+  },
+  {
+    "name": "Tenacity x10",
+    "category": "Trait",
+    "bodyMult": 1.05,
+    "critMult": 1.05
+  },
+  {
+    "name": "Tenacity x11",
+    "category": "Trait",
+    "bodyMult": 1.055,
+    "critMult": 1.055
+  },
+  {
+    "name": "Tenacity x12",
+    "category": "Trait",
+    "bodyMult": 1.06,
+    "critMult": 1.06
+  },
+  {
+    "name": "Tenacity x13",
+    "category": "Trait",
+    "bodyMult": 1.065,
+    "critMult": 1.065
+  },
+  {
+    "name": "Tenacity x14",
+    "category": "Trait",
+    "bodyMult": 1.07,
+    "critMult": 1.07
+  },
+  {
+    "name": "Tenacity x15",
+    "category": "Trait",
+    "bodyMult": 1.075,
+    "critMult": 1.075
+  },
+  {
+    "name": "Tenacity x16",
+    "category": "Trait",
+    "bodyMult": 1.08,
+    "critMult": 1.08
+  },
+  {
+    "name": "Tenacity x17",
+    "category": "Trait",
+    "bodyMult": 1.085,
+    "critMult": 1.085
+  },
+  {
+    "name": "Tenacity x18",
+    "category": "Trait",
+    "bodyMult": 1.09,
+    "critMult": 1.09
+  },
+  {
+    "name": "Tenacity x19",
+    "category": "Trait",
+    "bodyMult": 1.095,
+    "critMult": 1.095
+  },
+  {
+    "name": "Tenacity x20",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "The Fundamentals",
+    "category": "Trait",
+    "bodyMult": 1.1,
+    "critMult": 1.1
+  },
+  {
+    "name": "Touch of Malice",
+    "category": "Trait",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Traitor's Vessel",
+    "category": "Intrinsic",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Trench Barrel",
+    "category": "Trait",
+    "bodyMult": 1.5,
+    "critMult": 1.5
+  },
+  {
+    "name": "Triton Vice",
+    "category": "Melee",
+    "bodyMult": 2.0,
+    "critMult": 2.0
+  },
+  {
+    "name": "Unstoppable Force",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "Volatile Light (ricochet)",
+    "category": "Intrinsic",
+    "bodyMult": 1.35,
+    "critMult": 1.35
+  },
+  {
+    "name": "Vorpal Weapon (Primary)",
+    "category": "Trait",
+    "bodyMult": 1.6,
+    "critMult": 1.6
+  },
+  {
+    "name": "Vorpal Weapon (Special/Heavy)",
+    "category": "Trait",
+    "bodyMult": 1.2,
+    "critMult": 1.2
+  },
+  {
+    "name": "vs Arc-Debuffed Enemy",
+    "category": "Intrinsic",
+    "bodyMult": 1.3,
+    "critMult": 1.3
+  },
+  {
+    "name": "Whispered Breathing",
+    "category": "Trait",
+    "bodyMult": 1.0,
+    "critMult": 1.6162
+  },
+  {
+    "name": "Will Given Form",
+    "category": "Trait",
+    "bodyMult": 1.8,
+    "critMult": 1.8
+  },
+  {
+    "name": "Winter's Guile x1",
+    "category": "Melee",
+    "bodyMult": 1.55,
+    "critMult": 1.55
+  },
+  {
+    "name": "Winter's Guile x2",
+    "category": "Melee",
+    "bodyMult": 2.1,
+    "critMult": 2.1
+  },
+  {
+    "name": "Winter's Guile x3",
+    "category": "Melee",
+    "bodyMult": 2.65,
+    "critMult": 2.65
+  },
+  {
+    "name": "Winter's Guile x4",
+    "category": "Melee",
+    "bodyMult": 3.2,
+    "critMult": 3.2
+  },
+  {
+    "name": "Winter's Guile x5",
+    "category": "Melee",
+    "bodyMult": 3.75,
+    "critMult": 3.75
+  },
+  {
+    "name": "Wormgod Caress x1",
+    "category": "Melee",
+    "bodyMult": 1.4,
+    "critMult": 1.4
+  },
+  {
+    "name": "Wormgod Caress x2",
+    "category": "Melee",
+    "bodyMult": 1.8,
+    "critMult": 1.8
+  },
+  {
+    "name": "Wormgod Caress x3",
+    "category": "Melee",
+    "bodyMult": 2.2,
+    "critMult": 2.2
+  },
+  {
+    "name": "Wormgod Caress x4",
+    "category": "Melee",
+    "bodyMult": 2.6,
+    "critMult": 2.6
+  },
+  {
+    "name": "Wormgod Caress x5",
+    "category": "Melee",
+    "bodyMult": 3.0,
+    "critMult": 3.0
+  }
+]

@@ -1,0 +1,3803 @@
+[
+  {
+    "type": "Auto",
+    "frame": "Adaptive",
+    "ammo": "Primary",
+    "lookup": "Auto_p_Adaptive",
+    "fireRate": {
+      "interburst": 3.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 15.02,
+      "crit": 26.36
+    },
+    "rpm": 600,
+    "optimal": {
+      "combo": "9c0b",
+      "crits": 9,
+      "bodies": 0,
+      "ttk": 0.8,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 137,
+        "crits": 8,
+        "bodies": 1,
+        "combo": "8c1b"
+      }
+    ]
+  },
+  {
+    "type": "Auto",
+    "frame": "Balanced Heat",
+    "ammo": "Primary",
+    "lookup": "Auto_p_Balanced Heat",
+    "fireRate": {
+      "interburst": 4.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 20.01,
+      "crit": 33.94
+    },
+    "rpm": 450,
+    "optimal": {
+      "combo": "7c0b",
+      "crits": 7,
+      "bodies": 0,
+      "ttk": 0.8,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 157,
+        "crits": 6,
+        "bodies": 1,
+        "combo": "6c1b"
+      }
+    ]
+  },
+  {
+    "type": "Auto",
+    "frame": "High-Impact",
+    "ammo": "Primary",
+    "lookup": "Auto_p_High-Impact",
+    "fireRate": {
+      "interburst": 5.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 23.99,
+      "crit": 43.05
+    },
+    "rpm": 360,
+    "optimal": {
+      "combo": "5c1b",
+      "crits": 5,
+      "bodies": 1,
+      "ttk": 0.833,
+      "critPercent": 0.83
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 190,
+        "crits": 4,
+        "bodies": 2,
+        "combo": "4c2b"
+      }
+    ]
+  },
+  {
+    "type": "Auto",
+    "frame": "Lightweight",
+    "ammo": "Primary",
+    "lookup": "Auto_p_Lightweight",
+    "fireRate": {
+      "interburst": 2.5,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 13.61,
+      "crit": 23.09
+    },
+    "rpm": 720,
+    "optimal": {
+      "combo": "10c0b",
+      "crits": 10,
+      "bodies": 0,
+      "ttk": 0.75,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 178,
+        "crits": 9,
+        "bodies": 1,
+        "combo": "9c1b"
+      }
+    ]
+  },
+  {
+    "type": "Auto",
+    "frame": "Precision",
+    "ammo": "Primary",
+    "lookup": "Auto_p_Precision",
+    "fireRate": {
+      "interburst": 4.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 20.01,
+      "crit": 33.94
+    },
+    "rpm": 450,
+    "optimal": {
+      "combo": "7c0b",
+      "crits": 7,
+      "bodies": 0,
+      "ttk": 0.8,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 157,
+        "crits": 6,
+        "bodies": 1,
+        "combo": "6c1b"
+      }
+    ]
+  },
+  {
+    "type": "Auto",
+    "frame": "Rapid Fire",
+    "ammo": "Primary",
+    "lookup": "Auto_p_Rapid Fire",
+    "fireRate": {
+      "interburst": 2.5,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 13.61,
+      "crit": 23.09
+    },
+    "rpm": 720,
+    "optimal": {
+      "combo": "10c0b",
+      "crits": 10,
+      "bodies": 0,
+      "ttk": 0.75,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 178,
+        "crits": 9,
+        "bodies": 1,
+        "combo": "9c1b"
+      }
+    ]
+  },
+  {
+    "type": "Auto",
+    "frame": "Support",
+    "ammo": "Primary",
+    "lookup": "Auto_p_Support",
+    "fireRate": {
+      "interburst": 3.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 18.84,
+      "crit": 26.42
+    },
+    "rpm": 600,
+    "optimal": {
+      "combo": "8c1b",
+      "crits": 8,
+      "bodies": 1,
+      "ttk": 0.8,
+      "critPercent": 0.89
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 167,
+        "crits": 7,
+        "bodies": 2,
+        "combo": "7c2b"
+      }
+    ]
+  },
+  {
+    "type": "Auto",
+    "frame": "Necrochasm",
+    "ammo": "Primary",
+    "lookup": "Auto_p_Necrochasm",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 13.61,
+      "crit": 23.09
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "10c0b",
+      "crits": 10,
+      "bodies": 0,
+      "ttk": 0.6,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 178,
+        "crits": 9,
+        "bodies": 1,
+        "combo": "9c1b"
+      }
+    ]
+  },
+  {
+    "type": "Auto",
+    "frame": "Sweet Business",
+    "ammo": "Primary",
+    "lookup": "Auto_p_Sweet Business",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 16.47,
+      "crit": 25.35
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "8c2b",
+      "crits": 8,
+      "bodies": 2,
+      "ttk": 0.6,
+      "critPercent": 0.8
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 116,
+        "crits": 9,
+        "bodies": 0,
+        "combo": "9c0b"
+      },
+      {
+        "weaponStat": 128,
+        "crits": 7,
+        "bodies": 3,
+        "combo": "7c3b"
+      },
+      {
+        "weaponStat": 198,
+        "crits": 8,
+        "bodies": 1,
+        "combo": "8c1b"
+      }
+    ]
+  },
+  {
+    "type": "Auto",
+    "frame": "Tommy's Matchbook",
+    "ammo": "Primary",
+    "lookup": "Auto_p_Tommy's Matchbook",
+    "fireRate": {
+      "interburst": 2.5,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 13.61,
+      "crit": 23.09
+    },
+    "rpm": 720,
+    "optimal": {
+      "combo": "7c0b",
+      "crits": 7,
+      "bodies": 0,
+      "ttk": 0.5,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 116,
+        "crits": 6,
+        "bodies": 1,
+        "combo": "6c1b"
+      }
+    ]
+  },
+  {
+    "type": "Bow",
+    "frame": "High-Impact Longbow",
+    "ammo": "Primary",
+    "lookup": "Bow_p_High-Impact Longbow",
+    "fireRate": {
+      "interburst": 0.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 121.0,
+      "crit": 157.77
+    },
+    "rpm": 733,
+    "optimal": {
+      "combo": "0c2b",
+      "crits": 0,
+      "bodies": 2,
+      "ttk": 0.733,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Bow",
+    "frame": "Lightweight",
+    "ammo": "Primary",
+    "lookup": "Bow_p_Lightweight",
+    "fireRate": {
+      "interburst": 0.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 77.61,
+      "crit": 124.03
+    },
+    "rpm": 567,
+    "optimal": {
+      "combo": "2c0b",
+      "crits": 2,
+      "bodies": 0,
+      "ttk": 0.567,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Bow",
+    "frame": "Precision",
+    "ammo": "Primary",
+    "lookup": "Bow_p_Precision",
+    "fireRate": {
+      "interburst": 0.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 100.83,
+      "crit": 131.48
+    },
+    "rpm": 667,
+    "optimal": {
+      "combo": "1c1b",
+      "crits": 1,
+      "bodies": 1,
+      "ttk": 0.667,
+      "critPercent": 0.5
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Bow",
+    "frame": "Le Monarque",
+    "ammo": "Primary",
+    "lookup": "Bow_p_Le Monarque",
+    "fireRate": {
+      "interburst": 0.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 92.61,
+      "crit": 139.03
+    },
+    "rpm": 600,
+    "optimal": {
+      "combo": "1c1b",
+      "crits": 1,
+      "bodies": 1,
+      "ttk": 0.6,
+      "critPercent": 0.5
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Bow",
+    "frame": "Wish-Ender",
+    "ammo": "Primary",
+    "lookup": "Bow_p_Wish-Ender",
+    "fireRate": {
+      "interburst": 0.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 86.99,
+      "crit": 133.73
+    },
+    "rpm": 766,
+    "optimal": {
+      "combo": "2c0b",
+      "crits": 2,
+      "bodies": 0,
+      "ttk": 0.766,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 185,
+        "crits": 1,
+        "bodies": 1,
+        "combo": "1c1b"
+      }
+    ]
+  },
+  {
+    "type": "Grenade Launcher",
+    "frame": "Alethonym",
+    "ammo": "Primary",
+    "lookup": "Grenade Launcher_p_Alethonym",
+    "fireRate": {
+      "interburst": 20.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 129.24,
+      "crit": 129.24
+    },
+    "rpm": 90,
+    "optimal": {
+      "combo": "0c2b",
+      "crits": 0,
+      "bodies": 2,
+      "ttk": 0.667,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Grenade Launcher",
+    "frame": "Fighting Lion",
+    "ammo": "Primary",
+    "lookup": "Grenade Launcher_p_Fighting Lion",
+    "fireRate": {
+      "interburst": 20.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 144.95,
+      "crit": 144.95
+    },
+    "rpm": 90,
+    "optimal": {
+      "combo": "0c2b",
+      "crits": 0,
+      "bodies": 2,
+      "ttk": 0.667,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Adaptive",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Adaptive",
+    "fireRate": {
+      "interburst": 13.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 44.52,
+      "crit": 79.88
+    },
+    "rpm": 138,
+    "optimal": {
+      "combo": "3c0b",
+      "crits": 3,
+      "bodies": 0,
+      "ttk": 0.867,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Aggressive",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Aggressive",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 49.02,
+      "crit": 90.83
+    },
+    "rpm": 120,
+    "optimal": {
+      "combo": "2c1b",
+      "crits": 2,
+      "bodies": 1,
+      "ttk": 1.0,
+      "critPercent": 0.67
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Dynamic Heat",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Dynamic Heat",
+    "fireRate": {
+      "interburst": 10.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 46.42,
+      "crit": 72.36
+    },
+    "rpm": 180,
+    "optimal": {
+      "combo": "2c2b",
+      "crits": 2,
+      "bodies": 2,
+      "ttk": 1.0,
+      "critPercent": 0.5
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 178,
+        "crits": 3,
+        "bodies": 0,
+        "combo": "3c0b"
+      }
+    ]
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Heavy Burst",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Heavy Burst",
+    "fireRate": {
+      "interburst": 11.0,
+      "intraburst": 3.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 24.01,
+      "crit": 52.85
+    },
+    "rpm": 257,
+    "optimal": {
+      "combo": "4c1b",
+      "crits": 4,
+      "bodies": 1,
+      "ttk": 0.933,
+      "critPercent": 0.8
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Lightweight",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Lightweight",
+    "fireRate": {
+      "interburst": 13.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 44.52,
+      "crit": 79.88
+    },
+    "rpm": 138,
+    "optimal": {
+      "combo": "3c0b",
+      "crits": 3,
+      "bodies": 0,
+      "ttk": 0.867,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Precision",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Precision",
+    "fireRate": {
+      "interburst": 10.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 45.29,
+      "crit": 70.6
+    },
+    "rpm": 180,
+    "optimal": {
+      "combo": "2c2b",
+      "crits": 2,
+      "bodies": 2,
+      "ttk": 1.0,
+      "critPercent": 0.5
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Spread Shot",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Spread Shot",
+    "fireRate": {
+      "interburst": 18.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 120.02,
+      "crit": 144.72
+    },
+    "rpm": 100,
+    "optimal": {
+      "combo": "0c2b",
+      "crits": 0,
+      "bodies": 2,
+      "ttk": 0.6,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Ace of Spades",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Ace of Spades",
+    "fireRate": {
+      "interburst": 13.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 44.52,
+      "crit": 79.88
+    },
+    "rpm": 138,
+    "optimal": {
+      "combo": "2c1b",
+      "crits": 2,
+      "bodies": 1,
+      "ttk": 0.867,
+      "critPercent": 0.67
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Crimson",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Crimson",
+    "fireRate": {
+      "interburst": 6.0,
+      "intraburst": 3.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 18.01,
+      "crit": 33.38
+    },
+    "rpm": 450,
+    "optimal": {
+      "combo": "7c0b",
+      "crits": 7,
+      "bodies": 0,
+      "ttk": 0.8,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Graviton Spike",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Graviton Spike Stasis",
+    "fireRate": {
+      "interburst": 19.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 65.15,
+      "crit": 101.93
+    },
+    "rpm": 94,
+    "optimal": {
+      "combo": "1c2b",
+      "crits": 1,
+      "bodies": 2,
+      "ttk": 1.267,
+      "critPercent": 0.33
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Sturm",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Sturm",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 49.02,
+      "crit": 90.83
+    },
+    "rpm": 120,
+    "optimal": {
+      "combo": "1c1b",
+      "crits": 1,
+      "bodies": 1,
+      "ttk": 0.5,
+      "critPercent": 0.5
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Sunshot",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Sunshot",
+    "fireRate": {
+      "interburst": 12.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 42.04,
+      "crit": 77.7
+    },
+    "rpm": 150,
+    "optimal": {
+      "combo": "3c0b",
+      "crits": 3,
+      "bodies": 0,
+      "ttk": 0.8,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "The Last Word",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_The Last Word",
+    "fireRate": {
+      "interburst": 8.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 43.08,
+      "crit": 77.29
+    },
+    "rpm": 225,
+    "optimal": {
+      "combo": "3c0b",
+      "crits": 3,
+      "bodies": 0,
+      "ttk": 0.533,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Thorn",
+    "ammo": "Primary",
+    "lookup": "Hand Cannon_p_Thorn",
+    "fireRate": {
+      "interburst": 13.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 46.12,
+      "crit": 81.48
+    },
+    "rpm": 138,
+    "optimal": {
+      "combo": "3c0b",
+      "crits": 3,
+      "bodies": 0,
+      "ttk": 0.867,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Pulse",
+    "frame": "Adaptive",
+    "ammo": "Primary",
+    "lookup": "Pulse_p_Adaptive",
+    "fireRate": {
+      "interburst": 10.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 19.71,
+      "crit": 32.66
+    },
+    "rpm": 385,
+    "optimal": {
+      "combo": "6c2b",
+      "crits": 6,
+      "bodies": 2,
+      "ttk": 1.0,
+      "critPercent": 0.75
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 112,
+        "crits": 7,
+        "bodies": 0,
+        "combo": "7c0b"
+      },
+      {
+        "weaponStat": 168,
+        "crits": 5,
+        "bodies": 3,
+        "combo": "5c3b"
+      }
+    ]
+  },
+  {
+    "type": "Pulse",
+    "frame": "Aggressive Burst",
+    "ammo": "Primary",
+    "lookup": "Pulse_p_Aggressive Burst",
+    "fireRate": {
+      "interburst": 10.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 15.5,
+      "crit": 30.55
+    },
+    "rpm": 450,
+    "optimal": {
+      "combo": "8c0b",
+      "crits": 8,
+      "bodies": 0,
+      "ttk": 0.733,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 106,
+        "crits": 7,
+        "bodies": 1,
+        "combo": "7c1b"
+      }
+    ]
+  },
+  {
+    "type": "Pulse",
+    "frame": "Balanced Heat",
+    "ammo": "Primary",
+    "lookup": "Pulse_p_Balanced Heat",
+    "fireRate": {
+      "interburst": 6.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 15.5,
+      "crit": 28.73
+    },
+    "rpm": 540,
+    "optimal": {
+      "combo": "8c0b",
+      "crits": 8,
+      "bodies": 0,
+      "ttk": 0.733,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 183,
+        "crits": 7,
+        "bodies": 1,
+        "combo": "7c1b"
+      }
+    ]
+  },
+  {
+    "type": "Pulse",
+    "frame": "Dynamic Heat",
+    "ammo": "Primary",
+    "lookup": "Pulse_p_Dynamic Heat",
+    "fireRate": {
+      "interburst": 6.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 15.89,
+      "crit": 29.45
+    },
+    "rpm": 540,
+    "optimal": {
+      "combo": "8c0b",
+      "crits": 8,
+      "bodies": 0,
+      "ttk": 0.733,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 172,
+        "crits": 7,
+        "bodies": 1,
+        "combo": "7c1b"
+      }
+    ]
+  },
+  {
+    "type": "Pulse",
+    "frame": "Heavy Burst",
+    "ammo": "Primary",
+    "lookup": "Pulse_p_Heavy Burst",
+    "fireRate": {
+      "interburst": 8.0,
+      "intraburst": 3.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 23.03,
+      "crit": 42.68
+    },
+    "rpm": 327,
+    "optimal": {
+      "combo": "5c1b",
+      "crits": 5,
+      "bodies": 1,
+      "ttk": 0.833,
+      "critPercent": 0.83
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Pulse",
+    "frame": "High-Impact",
+    "ammo": "Primary",
+    "lookup": "Pulse_p_High-Impact",
+    "fireRate": {
+      "interburst": 12.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 21.5,
+      "crit": 38.57
+    },
+    "rpm": 337,
+    "optimal": {
+      "combo": "6c0b",
+      "crits": 6,
+      "bodies": 0,
+      "ttk": 0.667,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Pulse",
+    "frame": "Lightweight",
+    "ammo": "Primary",
+    "lookup": "Pulse_p_Lightweight",
+    "fireRate": {
+      "interburst": 8.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 19.71,
+      "crit": 31.5
+    },
+    "rpm": 450,
+    "optimal": {
+      "combo": "7c1b",
+      "crits": 7,
+      "bodies": 1,
+      "ttk": 0.867,
+      "critPercent": 0.88
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 114,
+        "crits": 6,
+        "bodies": 2,
+        "combo": "6c2b"
+      },
+      {
+        "weaponStat": 186,
+        "crits": 7,
+        "bodies": 0,
+        "combo": "7c0b"
+      }
+    ]
+  },
+  {
+    "type": "Pulse",
+    "frame": "Rapid Fire",
+    "ammo": "Primary",
+    "lookup": "Pulse_p_Rapid Fire",
+    "fireRate": {
+      "interburst": 6.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 15.5,
+      "crit": 28.73
+    },
+    "rpm": 540,
+    "optimal": {
+      "combo": "7c2b",
+      "crits": 7,
+      "bodies": 2,
+      "ttk": 0.8,
+      "critPercent": 0.78
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 102,
+        "crits": 8,
+        "bodies": 0,
+        "combo": "8c0b"
+      }
+    ]
+  },
+  {
+    "type": "Pulse",
+    "frame": "Revision Zero",
+    "ammo": "Primary",
+    "lookup": "Revision Zero_p_Hunter's Trace",
+    "fireRate": {
+      "interburst": 25.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 158.06,
+      "crit": 512.91
+    },
+    "rpm": 72,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Pulse",
+    "frame": "Vigilance Wing",
+    "ammo": "Primary",
+    "lookup": "Pulse_p_Vigilance Wing",
+    "fireRate": {
+      "interburst": 9.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 15.48,
+      "crit": 25.04
+    },
+    "rpm": 529,
+    "optimal": {
+      "combo": "8c2b",
+      "crits": 8,
+      "bodies": 2,
+      "ttk": 0.833,
+      "critPercent": 0.8
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 142,
+        "crits": 9,
+        "bodies": 0,
+        "combo": "9c0b"
+      },
+      {
+        "weaponStat": 175,
+        "crits": 7,
+        "bodies": 3,
+        "combo": "7c3b"
+      }
+    ]
+  },
+  {
+    "type": "Scout",
+    "frame": "Aggressive",
+    "ammo": "Primary",
+    "lookup": "Scout_p_Aggressive",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 54.0,
+      "crit": 91.59
+    },
+    "rpm": 120,
+    "optimal": {
+      "combo": "2c1b",
+      "crits": 2,
+      "bodies": 1,
+      "ttk": 1.0,
+      "critPercent": 0.67
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Scout",
+    "frame": "Balanced Heat",
+    "ammo": "Primary",
+    "lookup": "Scout_p_Balanced Heat",
+    "fireRate": {
+      "interburst": 7.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 27.99,
+      "crit": 54.61
+    },
+    "rpm": 257,
+    "optimal": {
+      "combo": "4c1b",
+      "crits": 4,
+      "bodies": 1,
+      "ttk": 0.933,
+      "critPercent": 0.8
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 152,
+        "crits": 3,
+        "bodies": 2,
+        "combo": "3c2b"
+      },
+      {
+        "weaponStat": 165,
+        "crits": 4,
+        "bodies": 0,
+        "combo": "4c0b"
+      }
+    ]
+  },
+  {
+    "type": "Scout",
+    "frame": "High-Impact",
+    "ammo": "Primary",
+    "lookup": "Scout_p_High-Impact",
+    "fireRate": {
+      "interburst": 12.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 42.04,
+      "crit": 84.5
+    },
+    "rpm": 150,
+    "optimal": {
+      "combo": "3c0b",
+      "crits": 3,
+      "bodies": 0,
+      "ttk": 0.8,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Scout",
+    "frame": "Lightweight",
+    "ammo": "Primary",
+    "lookup": "Scout_p_Lightweight",
+    "fireRate": {
+      "interburst": 9.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 38.02,
+      "crit": 64.49
+    },
+    "rpm": 200,
+    "optimal": {
+      "combo": "3c1b",
+      "crits": 3,
+      "bodies": 1,
+      "ttk": 0.9,
+      "critPercent": 0.75
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Scout",
+    "frame": "Precision",
+    "ammo": "Primary",
+    "lookup": "Scout_p_Precision",
+    "fireRate": {
+      "interburst": 10.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 38.54,
+      "crit": 69.14
+    },
+    "rpm": 180,
+    "optimal": {
+      "combo": "3c1b",
+      "crits": 3,
+      "bodies": 1,
+      "ttk": 1.0,
+      "critPercent": 0.75
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Scout",
+    "frame": "Rapid Fire",
+    "ammo": "Primary",
+    "lookup": "Scout_p_Rapid Fire",
+    "fireRate": {
+      "interburst": 7.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 27.99,
+      "crit": 54.61
+    },
+    "rpm": 257,
+    "optimal": {
+      "combo": "4c1b",
+      "crits": 4,
+      "bodies": 1,
+      "ttk": 0.933,
+      "critPercent": 0.8
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 193,
+        "crits": 3,
+        "bodies": 2,
+        "combo": "3c2b"
+      }
+    ]
+  },
+  {
+    "type": "Scout",
+    "frame": "Dead Man's Tale",
+    "ammo": "Primary",
+    "lookup": "Scout_p_Dead Man's Tale",
+    "fireRate": {
+      "interburst": 13.8,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 54.0,
+      "crit": 91.59
+    },
+    "rpm": 130,
+    "optimal": {
+      "combo": "2c1b",
+      "crits": 2,
+      "bodies": 1,
+      "ttk": 0.92,
+      "critPercent": 0.67
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Scout",
+    "frame": "Skyburner's Oath",
+    "ammo": "Primary",
+    "lookup": "Scout_p_Skyburner's Oath",
+    "fireRate": {
+      "interburst": 12.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 42.04,
+      "crit": 0
+    },
+    "rpm": 150,
+    "optimal": {
+      "combo": "N/A",
+      "crits": 0,
+      "bodies": 0,
+      "ttk": 0,
+      "critPercent": 0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Scout",
+    "frame": "Touch of Malice",
+    "ammo": "Primary",
+    "lookup": "Scout_p_Touch of Malice",
+    "fireRate": {
+      "interburst": 7.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 27.99,
+      "crit": 54.61
+    },
+    "rpm": 257,
+    "optimal": {
+      "combo": "3c1b",
+      "crits": 3,
+      "bodies": 1,
+      "ttk": 0.7,
+      "critPercent": 0.75
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Adaptive",
+    "ammo": "Primary",
+    "lookup": "Sidearm_p_Adaptive",
+    "fireRate": {
+      "interburst": 6.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 36.03,
+      "crit": 57.57
+    },
+    "rpm": 300,
+    "optimal": {
+      "combo": "4c0b",
+      "crits": 4,
+      "bodies": 0,
+      "ttk": 0.6,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Adaptive Burst",
+    "ammo": "Primary",
+    "lookup": "Sidearm_p_Adaptive Burst",
+    "fireRate": {
+      "interburst": 7.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 20.01,
+      "crit": 37.08
+    },
+    "rpm": 490,
+    "optimal": {
+      "combo": "6c1b",
+      "crits": 6,
+      "bodies": 1,
+      "ttk": 0.733,
+      "critPercent": 0.86
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 141,
+        "crits": 5,
+        "bodies": 2,
+        "combo": "5c2b"
+      },
+      {
+        "weaponStat": 168,
+        "crits": 6,
+        "bodies": 0,
+        "combo": "6c0b"
+      }
+    ]
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Dynamic Heat",
+    "ammo": "Primary",
+    "lookup": "Sidearm_p_Dynamic Heat",
+    "fireRate": {
+      "interburst": 5.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 33.33,
+      "crit": 53.27
+    },
+    "rpm": 360,
+    "optimal": {
+      "combo": "4c1b",
+      "crits": 4,
+      "bodies": 1,
+      "ttk": 0.667,
+      "critPercent": 0.8
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 132,
+        "crits": 3,
+        "bodies": 2,
+        "combo": "3c2b"
+      }
+    ]
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Heavy Burst",
+    "ammo": "Primary",
+    "lookup": "Sidearm_p_Heavy Burst",
+    "fireRate": {
+      "interburst": 8.0,
+      "intraburst": 3.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 31.01,
+      "crit": 49.55
+    },
+    "rpm": 327,
+    "optimal": {
+      "combo": "5c0b",
+      "crits": 5,
+      "bodies": 0,
+      "ttk": 0.733,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 107,
+        "crits": 4,
+        "bodies": 1,
+        "combo": "4c1b"
+      }
+    ]
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Lightweight",
+    "ammo": "Primary",
+    "lookup": "Sidearm_p_Lightweight",
+    "fireRate": {
+      "interburst": 5.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 31.01,
+      "crit": 49.55
+    },
+    "rpm": 360,
+    "optimal": {
+      "combo": "5c0b",
+      "crits": 5,
+      "bodies": 0,
+      "ttk": 0.667,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 107,
+        "crits": 4,
+        "bodies": 1,
+        "combo": "4c1b"
+      }
+    ]
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Precision",
+    "ammo": "Primary",
+    "lookup": "Sidearm_p_Precision",
+    "fireRate": {
+      "interburst": 7.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 40.02,
+      "crit": 63.95
+    },
+    "rpm": 257,
+    "optimal": {
+      "combo": "3c1b",
+      "crits": 3,
+      "bodies": 1,
+      "ttk": 0.7,
+      "critPercent": 0.75
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Rapid Fire",
+    "ammo": "Primary",
+    "lookup": "Sidearm_p_Rapid Fire",
+    "fireRate": {
+      "interburst": 4.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 25.01,
+      "crit": 39.97
+    },
+    "rpm": 450,
+    "optimal": {
+      "combo": "6c0b",
+      "crits": 6,
+      "bodies": 0,
+      "ttk": 0.667,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 146,
+        "crits": 5,
+        "bodies": 1,
+        "combo": "5c1b"
+      }
+    ]
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Final Warning",
+    "ammo": "Primary",
+    "lookup": "Sidearm_p_Final Warning",
+    "fireRate": {
+      "interburst": 4.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 25.19,
+      "crit": 40.26
+    },
+    "rpm": 450,
+    "optimal": {
+      "combo": "4c1b",
+      "crits": 4,
+      "bodies": 1,
+      "ttk": 0.533,
+      "critPercent": 0.8
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 137,
+        "crits": 3,
+        "bodies": 2,
+        "combo": "3c2b"
+      }
+    ]
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Trespasser",
+    "ammo": "Primary",
+    "lookup": "Sidearm_p_Trespasser",
+    "fireRate": {
+      "interburst": 7.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 20.01,
+      "crit": 37.08
+    },
+    "rpm": 635,
+    "optimal": {
+      "combo": "6c1b",
+      "crits": 6,
+      "bodies": 1,
+      "ttk": 0.567,
+      "critPercent": 0.86
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 141,
+        "crits": 5,
+        "bodies": 2,
+        "combo": "5c2b"
+      },
+      {
+        "weaponStat": 168,
+        "crits": 6,
+        "bodies": 0,
+        "combo": "6c0b"
+      }
+    ]
+  },
+  {
+    "type": "SMG",
+    "frame": "Adaptive",
+    "ammo": "Primary",
+    "lookup": "SMG_p_Adaptive",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 11.5,
+      "crit": 19.06
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "11c2b",
+      "crits": 11,
+      "bodies": 2,
+      "ttk": 0.8,
+      "critPercent": 0.85
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 112,
+        "crits": 12,
+        "bodies": 0,
+        "combo": "12c0b"
+      },
+      {
+        "weaponStat": 144,
+        "crits": 10,
+        "bodies": 3,
+        "combo": "10c3b"
+      },
+      {
+        "weaponStat": 181,
+        "crits": 11,
+        "bodies": 1,
+        "combo": "11c1b"
+      }
+    ]
+  },
+  {
+    "type": "SMG",
+    "frame": "Aggressive",
+    "ammo": "Primary",
+    "lookup": "SMG_p_Aggressive",
+    "fireRate": {
+      "interburst": 2.5,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 13.62,
+      "crit": 23.89
+    },
+    "rpm": 720,
+    "optimal": {
+      "combo": "10c0b",
+      "crits": 10,
+      "bodies": 0,
+      "ttk": 0.75,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 112,
+        "crits": 9,
+        "bodies": 1,
+        "combo": "9c1b"
+      }
+    ]
+  },
+  {
+    "type": "SMG",
+    "frame": "Balanced Heat",
+    "ammo": "Primary",
+    "lookup": "SMG_p_Balanced Heat",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 10.6,
+      "crit": 20.05
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "11c1b",
+      "crits": 11,
+      "bodies": 1,
+      "ttk": 0.733,
+      "critPercent": 0.92
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 134,
+        "crits": 10,
+        "bodies": 2,
+        "combo": "10c2b"
+      },
+      {
+        "weaponStat": 145,
+        "crits": 11,
+        "bodies": 0,
+        "combo": "11c0b"
+      }
+    ]
+  },
+  {
+    "type": "SMG",
+    "frame": "Lightweight",
+    "ammo": "Primary",
+    "lookup": "SMG_p_Lightweight",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 10.6,
+      "crit": 20.05
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "11c1b",
+      "crits": 11,
+      "bodies": 1,
+      "ttk": 0.733,
+      "critPercent": 0.92
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 175,
+        "crits": 10,
+        "bodies": 2,
+        "combo": "10c2b"
+      },
+      {
+        "weaponStat": 186,
+        "crits": 11,
+        "bodies": 0,
+        "combo": "11c0b"
+      }
+    ]
+  },
+  {
+    "type": "SMG",
+    "frame": "Precision",
+    "ammo": "Primary",
+    "lookup": "SMG_p_Precision",
+    "fireRate": {
+      "interburst": 3.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 16.7,
+      "crit": 26.68
+    },
+    "rpm": 600,
+    "optimal": {
+      "combo": "8c1b",
+      "crits": 8,
+      "bodies": 1,
+      "ttk": 0.8,
+      "critPercent": 0.89
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 190,
+        "crits": 7,
+        "bodies": 2,
+        "combo": "7c2b"
+      }
+    ]
+  },
+  {
+    "type": "SMG",
+    "frame": "Huckleberry",
+    "ammo": "Primary",
+    "lookup": "SMG_p_Huckleberry",
+    "fireRate": {
+      "interburst": 2.5,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 13.62,
+      "crit": 23.89
+    },
+    "rpm": 720,
+    "optimal": {
+      "combo": "9c0b",
+      "crits": 9,
+      "bodies": 0,
+      "ttk": 0.667,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 143,
+        "crits": 8,
+        "bodies": 1,
+        "combo": "8c1b"
+      }
+    ]
+  },
+  {
+    "type": "SMG",
+    "frame": "Osteo Striga",
+    "ammo": "Primary",
+    "lookup": "SMG_p_Osteo Striga",
+    "fireRate": {
+      "interburst": 3.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 18.5,
+      "crit": 29.57
+    },
+    "rpm": 600,
+    "optimal": {
+      "combo": "8c0b",
+      "crits": 8,
+      "bodies": 0,
+      "ttk": 0.7,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 141,
+        "crits": 7,
+        "bodies": 1,
+        "combo": "7c1b"
+      }
+    ]
+  },
+  {
+    "type": "SMG",
+    "frame": "Risk Runner",
+    "ammo": "Primary",
+    "lookup": "SMG_p_Risk Runner",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 11.5,
+      "crit": 19.06
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "11c0b",
+      "crits": 11,
+      "bodies": 0,
+      "ttk": 0.667,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 170,
+        "crits": 10,
+        "bodies": 1,
+        "combo": "10c1b"
+      }
+    ]
+  },
+  {
+    "type": "SMG",
+    "frame": "Tarrabah",
+    "ammo": "Primary",
+    "lookup": "SMG_p_Tarrabah",
+    "fireRate": {
+      "interburst": 2.5,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 13.62,
+      "crit": 23.89
+    },
+    "rpm": 720,
+    "optimal": {
+      "combo": "0c8b",
+      "crits": 0,
+      "bodies": 8,
+      "ttk": 0.583,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Trace",
+    "frame": "Lodestar",
+    "ammo": "Primary",
+    "lookup": "Lodestar_p_Pulse",
+    "fireRate": {
+      "interburst": 6.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 15.5,
+      "crit": 28.73
+    },
+    "rpm": 540,
+    "optimal": {
+      "combo": "6c1b",
+      "crits": 6,
+      "bodies": 1,
+      "ttk": 0.667,
+      "critPercent": 0.86
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 126,
+        "crits": 5,
+        "bodies": 2,
+        "combo": "5c2b"
+      },
+      {
+        "weaponStat": 153,
+        "crits": 6,
+        "bodies": 0,
+        "combo": "6c0b"
+      }
+    ]
+  },
+  {
+    "type": "Auto",
+    "frame": "Choir of One",
+    "ammo": "Special",
+    "lookup": "Auto_s_Choir of One",
+    "fireRate": {
+      "interburst": 8.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 41.99,
+      "crit": 75.33
+    },
+    "rpm": 225,
+    "optimal": {
+      "combo": "2c2b",
+      "crits": 2,
+      "bodies": 2,
+      "ttk": 0.8,
+      "critPercent": 0.5
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 136,
+        "crits": 3,
+        "bodies": 0,
+        "combo": "3c0b"
+      }
+    ]
+  },
+  {
+    "type": "Bow",
+    "frame": "Heirloom",
+    "ammo": "Special",
+    "lookup": "Bow_s_Heirloom",
+    "fireRate": {
+      "interburst": 0.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 164.74,
+      "crit": 172.36
+    },
+    "rpm": 0,
+    "optimal": {
+      "combo": "0c2b",
+      "crits": 0,
+      "bodies": 2,
+      "ttk": 0.0,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Fusion",
+    "frame": "Adaptive",
+    "ammo": "Special",
+    "lookup": "Fusion_s_Adaptive",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 2.0
+    },
+    "baseDamage": {
+      "body": 46.29,
+      "crit": 46.29
+    },
+    "rpm": 667,
+    "optimal": {
+      "combo": "0c5b",
+      "crits": 0,
+      "bodies": 5,
+      "ttk": 4.668,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Fusion",
+    "frame": "Aggressive",
+    "ammo": "Special",
+    "lookup": "Fusion_s_Aggressive",
+    "fireRate": {
+      "interburst": 19.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 49.4,
+      "crit": 49.4
+    },
+    "rpm": 667,
+    "optimal": {
+      "combo": "0c5b",
+      "crits": 0,
+      "bodies": 5,
+      "ttk": 1.5,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Fusion",
+    "frame": "High-Impact",
+    "ammo": "Special",
+    "lookup": "Fusion_s_High-Impact",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 2.0
+    },
+    "baseDamage": {
+      "body": 79.22,
+      "crit": 79.22
+    },
+    "rpm": 967,
+    "optimal": {
+      "combo": "0c3b",
+      "crits": 0,
+      "bodies": 3,
+      "ttk": 2.934,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Fusion",
+    "frame": "Precision",
+    "ammo": "Special",
+    "lookup": "Fusion_s_Precision",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 2.0
+    },
+    "baseDamage": {
+      "body": 48.0,
+      "crit": 48.0
+    },
+    "rpm": 800,
+    "optimal": {
+      "combo": "0c5b",
+      "crits": 0,
+      "bodies": 5,
+      "ttk": 5.2,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Fusion",
+    "frame": "Rapid Fire",
+    "ammo": "Special",
+    "lookup": "Fusion_s_Rapid Fire",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 2.0
+    },
+    "baseDamage": {
+      "body": 33.97,
+      "crit": 33.97
+    },
+    "rpm": 533,
+    "optimal": {
+      "combo": "0c7b",
+      "crits": 0,
+      "bodies": 7,
+      "ttk": 6.198,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Fusion",
+    "frame": "Bastion",
+    "ammo": "Special",
+    "lookup": "Fusion_s_Bastion",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": -0.01,
+      "crit": -0.01
+    },
+    "rpm": 840,
+    "optimal": {
+      "combo": "N/A",
+      "crits": 0,
+      "bodies": 0,
+      "ttk": 0,
+      "critPercent": 0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Fusion",
+    "frame": "Delicate Tomb",
+    "ammo": "Special",
+    "lookup": "Fusion_s_Delicate Tomb",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 16.99,
+      "crit": 16.99
+    },
+    "rpm": 573,
+    "optimal": {
+      "combo": "0c12b",
+      "crits": 0,
+      "bodies": 12,
+      "ttk": 1.74,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Fusion",
+    "frame": "Merciless",
+    "ammo": "Special",
+    "lookup": "Fusion_s_Merciless",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 2.0
+    },
+    "baseDamage": {
+      "body": 79.22,
+      "crit": 79.22
+    },
+    "rpm": 1000,
+    "optimal": {
+      "combo": "0c3b",
+      "crits": 0,
+      "bodies": 3,
+      "ttk": 3.0,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Fusion",
+    "frame": "Telesto",
+    "ammo": "Special",
+    "lookup": "Fusion_s_Telesto",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 2.0
+    },
+    "baseDamage": {
+      "body": 37.34,
+      "crit": 37.34
+    },
+    "rpm": 833,
+    "optimal": {
+      "combo": "0c7b",
+      "crits": 0,
+      "bodies": 7,
+      "ttk": 7.998,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Fusion",
+    "frame": "Tesselation",
+    "ammo": "Special",
+    "lookup": "Fusion_s_Tesselation",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 2.0
+    },
+    "baseDamage": {
+      "body": 0,
+      "crit": 0
+    },
+    "rpm": 667,
+    "optimal": {
+      "combo": "N/A",
+      "crits": 0,
+      "bodies": 0,
+      "ttk": 0,
+      "critPercent": 0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Grenade Launcher",
+    "frame": "Area Denial",
+    "ammo": "Special",
+    "lookup": "Grenade Launcher_s_Area Denial",
+    "fireRate": {
+      "interburst": 7.5,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 20.01,
+      "crit": 20.01
+    },
+    "rpm": 240,
+    "optimal": {
+      "combo": "0c12b",
+      "crits": 0,
+      "bodies": 12,
+      "ttk": 2.75,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Grenade Launcher",
+    "frame": "Micro-Missile",
+    "ammo": "Special",
+    "lookup": "Grenade Launcher_s_Micro-Missile",
+    "fireRate": {
+      "interburst": 20.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 143.83,
+      "crit": 143.83
+    },
+    "rpm": 90,
+    "optimal": {
+      "combo": "0c2b",
+      "crits": 0,
+      "bodies": 2,
+      "ttk": 0.667,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Grenade Launcher",
+    "frame": "Wave-Frame",
+    "ammo": "Special",
+    "lookup": "Grenade Launcher_s_Wave-Frame",
+    "fireRate": {
+      "interburst": 25.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 0.0,
+      "crit": 0.0
+    },
+    "rpm": 72,
+    "optimal": {
+      "combo": "N/A",
+      "crits": 0,
+      "bodies": 0,
+      "ttk": 0,
+      "critPercent": 0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Grenade Launcher",
+    "frame": "Dead Messenger",
+    "ammo": "Special",
+    "lookup": "Grenade Launcher_s_Dead Messenger",
+    "fireRate": {
+      "interburst": 25.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 0.0,
+      "crit": 0.0
+    },
+    "rpm": 72,
+    "optimal": {
+      "combo": "N/A",
+      "crits": 0,
+      "bodies": 0,
+      "ttk": 0,
+      "critPercent": 0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Grenade Launcher",
+    "frame": "Ex Diris",
+    "ammo": "Special",
+    "lookup": "Grenade Launcher_s_Ex Diris",
+    "fireRate": {
+      "interburst": 0,
+      "intraburst": 0,
+      "subburst": 0
+    },
+    "baseDamage": {
+      "body": 0,
+      "crit": 0
+    },
+    "rpm": 0,
+    "optimal": {
+      "combo": "N/A",
+      "crits": 0,
+      "bodies": 0,
+      "ttk": 0,
+      "critPercent": 0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Dynamic Heat",
+    "ammo": "Special",
+    "lookup": "Hand Cannon_s_Dynamic Heat",
+    "fireRate": {
+      "interburst": 10.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 60.05,
+      "crit": 90.08
+    },
+    "rpm": 180,
+    "optimal": {
+      "combo": "2c1b",
+      "crits": 2,
+      "bodies": 1,
+      "ttk": 0.667,
+      "critPercent": 0.67
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Hand Cannon",
+    "frame": "Eriana's Vow",
+    "ammo": "Special",
+    "lookup": "Hand Cannon_s_Eriana's Vow",
+    "fireRate": {
+      "interburst": 20.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 76.99,
+      "crit": 162.22
+    },
+    "rpm": 90,
+    "optimal": {
+      "combo": "1c1b",
+      "crits": 1,
+      "bodies": 1,
+      "ttk": 0.667,
+      "critPercent": 0.5
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Linear Fusion",
+    "frame": "Arbalest",
+    "ammo": "Special",
+    "lookup": "Linear Fusion_s_Arbalest",
+    "fireRate": {
+      "interburst": 31.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 132.07,
+      "crit": 568.42
+    },
+    "rpm": 533,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Linear Fusion",
+    "frame": "Euphony",
+    "ammo": "Special",
+    "lookup": "Linear Fusion_s_Euphony",
+    "fireRate": {
+      "interburst": 31.0,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 39.2,
+      "crit": 134.9
+    },
+    "rpm": 533,
+    "optimal": {
+      "combo": "2c0b",
+      "crits": 2,
+      "bodies": 0,
+      "ttk": 0.067,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Linear Fusion",
+    "frame": "Lorentz Driver",
+    "ammo": "Special",
+    "lookup": "Linear Fusion_s_Lorentz Driver",
+    "fireRate": {
+      "interburst": 31.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 132.07,
+      "crit": 568.42
+    },
+    "rpm": 533,
+    "optimal": {
+      "combo": "0c1b",
+      "crits": 0,
+      "bodies": 1,
+      "ttk": 0.0,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Pulse",
+    "frame": "Micro-Missile",
+    "ammo": "Special",
+    "lookup": "Pulse_s_Micro-Missile",
+    "fireRate": {
+      "interburst": 9.0,
+      "intraburst": 4.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 30.23,
+      "crit": 30.23
+    },
+    "rpm": 317,
+    "optimal": {
+      "combo": "0c8b",
+      "crits": 0,
+      "bodies": 8,
+      "ttk": 1.267,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Shotgun",
+    "frame": "Aggressive",
+    "ammo": "Special",
+    "lookup": "Shotgun_s_Aggressive",
+    "fireRate": {
+      "interburst": 24.75,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 28.0,
+      "crit": 31.02
+    },
+    "rpm": 72,
+    "optimal": {
+      "combo": "2c6b",
+      "crits": 2,
+      "bodies": 6,
+      "ttk": 5.775,
+      "critPercent": 0.25
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 127,
+        "crits": 1,
+        "bodies": 7,
+        "combo": "1c7b"
+      }
+    ]
+  },
+  {
+    "type": "Shotgun",
+    "frame": "Heavy Burst",
+    "ammo": "Special",
+    "lookup": "Shotgun_s_Heavy Burst",
+    "fireRate": {
+      "interburst": 19.0,
+      "intraburst": 0.0,
+      "subburst": 6.0
+    },
+    "baseDamage": {
+      "body": 107.06,
+      "crit": 187.87
+    },
+    "rpm": 72,
+    "optimal": {
+      "combo": "1c1b",
+      "crits": 1,
+      "bodies": 1,
+      "ttk": 0.633,
+      "critPercent": 0.5
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Shotgun",
+    "frame": "Lightweight",
+    "ammo": "Special",
+    "lookup": "Shotgun_s_Lightweight",
+    "fireRate": {
+      "interburst": 22.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 23.01,
+      "crit": 25.49
+    },
+    "rpm": 81,
+    "optimal": {
+      "combo": "0c10b",
+      "crits": 0,
+      "bodies": 10,
+      "ttk": 6.6,
+      "critPercent": 0.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 106,
+        "crits": 9,
+        "bodies": 0,
+        "combo": "9c0b"
+      },
+      {
+        "weaponStat": 128,
+        "crits": 8,
+        "bodies": 1,
+        "combo": "8c1b"
+      },
+      {
+        "weaponStat": 150,
+        "crits": 7,
+        "bodies": 2,
+        "combo": "7c2b"
+      },
+      {
+        "weaponStat": 173,
+        "crits": 6,
+        "bodies": 3,
+        "combo": "6c3b"
+      },
+      {
+        "weaponStat": 197,
+        "crits": 5,
+        "bodies": 4,
+        "combo": "5c4b"
+      }
+    ]
+  },
+  {
+    "type": "Shotgun",
+    "frame": "Pinpoint Slug",
+    "ammo": "Special",
+    "lookup": "Shotgun_s_Pinpoint Slug",
+    "fireRate": {
+      "interburst": 28.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 170.1,
+      "crit": 298.51
+    },
+    "rpm": 64,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Shotgun",
+    "frame": "Precision",
+    "ammo": "Special",
+    "lookup": "Shotgun_s_Precision",
+    "fireRate": {
+      "interburst": 28.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 23.01,
+      "crit": 25.49
+    },
+    "rpm": 64,
+    "optimal": {
+      "combo": "0c10b",
+      "crits": 0,
+      "bodies": 10,
+      "ttk": 8.4,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Shotgun",
+    "frame": "Rapid Fire",
+    "ammo": "Special",
+    "lookup": "Shotgun_s_Rapid Fire",
+    "fireRate": {
+      "interburst": 13.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 20.0,
+      "crit": 22.15
+    },
+    "rpm": 138,
+    "optimal": {
+      "combo": "5c6b",
+      "crits": 5,
+      "bodies": 6,
+      "ttk": 4.333,
+      "critPercent": 0.45
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 113,
+        "crits": 4,
+        "bodies": 7,
+        "combo": "4c7b"
+      },
+      {
+        "weaponStat": 132,
+        "crits": 3,
+        "bodies": 8,
+        "combo": "3c8b"
+      },
+      {
+        "weaponStat": 152,
+        "crits": 2,
+        "bodies": 9,
+        "combo": "2c9b"
+      },
+      {
+        "weaponStat": 172,
+        "crits": 1,
+        "bodies": 10,
+        "combo": "1c10b"
+      },
+      {
+        "weaponStat": 177,
+        "crits": 10,
+        "bodies": 0,
+        "combo": "10c0b"
+      },
+      {
+        "weaponStat": 198,
+        "crits": 9,
+        "bodies": 1,
+        "combo": "9c1b"
+      }
+    ]
+  },
+  {
+    "type": "Shotgun",
+    "frame": "Rapid Fire Slug",
+    "ammo": "Special",
+    "lookup": "Shotgun_s_Rapid Fire Slug",
+    "fireRate": {
+      "interburst": 21.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 160.11,
+      "crit": 280.97
+    },
+    "rpm": 85,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Shotgun",
+    "frame": "Chaperone",
+    "ammo": "Special",
+    "lookup": "Shotgun_s_Chaperone",
+    "fireRate": {
+      "interburst": 12.18,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 160.11,
+      "crit": 280.97
+    },
+    "rpm": 147,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Shotgun",
+    "frame": "Duality",
+    "ammo": "Special",
+    "lookup": "Shotgun_s_Duality",
+    "fireRate": {
+      "interburst": 28.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 23.09,
+      "crit": 25.58
+    },
+    "rpm": 64,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Shotgun",
+    "frame": "Lord of Wolves",
+    "ammo": "Special",
+    "lookup": "Shotgun_s_Lord of Wolves",
+    "fireRate": {
+      "interburst": 2.4,
+      "intraburst": 2.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 22.48,
+      "crit": 42.54
+    },
+    "rpm": 865,
+    "optimal": {
+      "combo": "2c3b",
+      "crits": 2,
+      "bodies": 3,
+      "ttk": 0.267,
+      "critPercent": 0.4
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 105,
+        "crits": 4,
+        "bodies": 0,
+        "combo": "4c0b"
+      },
+      {
+        "weaponStat": 116,
+        "crits": 1,
+        "bodies": 4,
+        "combo": "1c4b"
+      }
+    ]
+  },
+  {
+    "type": "Shotgun",
+    "frame": "Slayer's Fang",
+    "ammo": "Special",
+    "lookup": "Shotgun_s_Slayer's Fang",
+    "fireRate": {
+      "interburst": 25.2,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 170.1,
+      "crit": 298.51
+    },
+    "rpm": 71,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Buried Bloodline",
+    "ammo": "Special",
+    "lookup": "Sidearm_s_Buried Bloodline",
+    "fireRate": {
+      "interburst": 18.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 42.3,
+      "crit": 75.89
+    },
+    "rpm": 100,
+    "optimal": {
+      "combo": "2c2b",
+      "crits": 2,
+      "bodies": 2,
+      "ttk": 1.8,
+      "critPercent": 0.5
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 121,
+        "crits": 3,
+        "bodies": 0,
+        "combo": "3c0b"
+      }
+    ]
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Forerunner",
+    "ammo": "Special",
+    "lookup": "Sidearm_s_Forerunner",
+    "fireRate": {
+      "interburst": 9.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 41.93,
+      "crit": 77.7
+    },
+    "rpm": 200,
+    "optimal": {
+      "combo": "3c0b",
+      "crits": 3,
+      "bodies": 0,
+      "ttk": 0.6,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sniper",
+    "frame": "Adaptive",
+    "ammo": "Special",
+    "lookup": "Sniper_s_Adaptive",
+    "fireRate": {
+      "interburst": 20.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 125.06,
+      "crit": 405.84
+    },
+    "rpm": 90,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sniper",
+    "frame": "Aggressive",
+    "ammo": "Special",
+    "lookup": "Sniper_s_Aggressive",
+    "fireRate": {
+      "interburst": 25.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 141.89,
+      "crit": 496.63
+    },
+    "rpm": 72,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sniper",
+    "frame": "Dynamic Heat",
+    "ammo": "Special",
+    "lookup": "Sniper_s_Dynamic Heat",
+    "fireRate": {
+      "interburst": 13.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 113.11,
+      "crit": 389.22
+    },
+    "rpm": 138,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sniper",
+    "frame": "Rapid Fire",
+    "ammo": "Special",
+    "lookup": "Sniper_s_Rapid Fire",
+    "fireRate": {
+      "interburst": 13.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 85.03,
+      "crit": 292.62
+    },
+    "rpm": 138,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sniper",
+    "frame": "Borealis",
+    "ammo": "Special",
+    "lookup": "Sniper_s_Borealis",
+    "fireRate": {
+      "interburst": 25.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 141.89,
+      "crit": 496.63
+    },
+    "rpm": 72,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sniper",
+    "frame": "Ice Breaker",
+    "ammo": "Special",
+    "lookup": "Sniper_s_Ice Breaker",
+    "fireRate": {
+      "interburst": 36.75,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 141.89,
+      "crit": 496.63
+    },
+    "rpm": 48,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sniper",
+    "frame": "Izanagi's Burden",
+    "ammo": "Special",
+    "lookup": "Sniper_s_Izanagi's Burden",
+    "fireRate": {
+      "interburst": 20.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 125.06,
+      "crit": 405.84
+    },
+    "rpm": 90,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sniper",
+    "frame": "New Land Beyond",
+    "ammo": "Special",
+    "lookup": "Sniper_s_New Land Beyond",
+    "fireRate": {
+      "interburst": 25.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 155.12,
+      "crit": 427.35
+    },
+    "rpm": 72,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Trace",
+    "frame": "Adaptive",
+    "ammo": "Special",
+    "lookup": "Trace_s_Adaptive",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 15.01,
+      "crit": 20.16
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "10c2b",
+      "crits": 10,
+      "bodies": 2,
+      "ttk": 0.733,
+      "critPercent": 0.83
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 132,
+        "crits": 9,
+        "bodies": 3,
+        "combo": "9c3b"
+      },
+      {
+        "weaponStat": 175,
+        "crits": 11,
+        "bodies": 0,
+        "combo": "11c0b"
+      },
+      {
+        "weaponStat": 179,
+        "crits": 8,
+        "bodies": 4,
+        "combo": "8c4b"
+      }
+    ]
+  },
+  {
+    "type": "Trace",
+    "frame": "Ager's Sceptre",
+    "ammo": "Special",
+    "lookup": "Trace_s_Ager's Sceptre",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 15.01,
+      "crit": 20.16
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "5c2b",
+      "crits": 5,
+      "bodies": 2,
+      "ttk": 0.4,
+      "critPercent": 0.71
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 134,
+        "crits": 4,
+        "bodies": 3,
+        "combo": "4c3b"
+      }
+    ]
+  },
+  {
+    "type": "Trace",
+    "frame": "Divinity",
+    "ammo": "Special",
+    "lookup": "Trace_s_Divinity",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 7.5,
+      "crit": 10.08
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "23c0b",
+      "crits": 23,
+      "bodies": 0,
+      "ttk": 1.467,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 107,
+        "crits": 22,
+        "bodies": 1,
+        "combo": "22c1b"
+      },
+      {
+        "weaponStat": 130,
+        "crits": 21,
+        "bodies": 2,
+        "combo": "21c2b"
+      },
+      {
+        "weaponStat": 153,
+        "crits": 20,
+        "bodies": 3,
+        "combo": "20c3b"
+      },
+      {
+        "weaponStat": 175,
+        "crits": 22,
+        "bodies": 0,
+        "combo": "22c0b"
+      },
+      {
+        "weaponStat": 177,
+        "crits": 19,
+        "bodies": 4,
+        "combo": "19c4b"
+      },
+      {
+        "weaponStat": 200,
+        "crits": 21,
+        "bodies": 1,
+        "combo": "21c1b"
+      }
+    ]
+  },
+  {
+    "type": "Trace",
+    "frame": "Wavesplitter",
+    "ammo": "Special",
+    "lookup": "Trace_s_Wavesplitter",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 15.01,
+      "crit": 20.16
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "8c3b",
+      "crits": 8,
+      "bodies": 3,
+      "ttk": 0.667,
+      "critPercent": 0.73
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 131,
+        "crits": 10,
+        "bodies": 0,
+        "combo": "10c0b"
+      },
+      {
+        "weaponStat": 135,
+        "crits": 7,
+        "bodies": 4,
+        "combo": "7c4b"
+      },
+      {
+        "weaponStat": 184,
+        "crits": 9,
+        "bodies": 1,
+        "combo": "9c1b"
+      },
+      {
+        "weaponStat": 189,
+        "crits": 6,
+        "bodies": 5,
+        "combo": "6c5b"
+      }
+    ]
+  },
+  {
+    "type": "Bow",
+    "frame": "High-Impact",
+    "ammo": "Heavy",
+    "lookup": "Bow_h_High-Impact",
+    "fireRate": {
+      "interburst": 0.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 196.52,
+      "crit": 263.95
+    },
+    "rpm": 0,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Linear Fusion",
+    "frame": "Adaptive Burst",
+    "ammo": "Heavy",
+    "lookup": "Linear Fusion_h_Adaptive Burst",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 6.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 78.4,
+      "crit": 269.79
+    },
+    "rpm": 499,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Linear Fusion",
+    "frame": "Precision",
+    "ammo": "Heavy",
+    "lookup": "Linear Fusion_h_Precision",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 165.09,
+      "crit": 568.09
+    },
+    "rpm": 533,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Linear Fusion",
+    "frame": "Sleeper Simulant",
+    "ammo": "Heavy",
+    "lookup": "Linear Fusion_h_Sleeper Simulant",
+    "fireRate": {
+      "interburst": 15.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 0,
+      "crit": 0
+    },
+    "rpm": 774,
+    "optimal": {
+      "combo": "N/A",
+      "crits": 0,
+      "bodies": 0,
+      "ttk": 0,
+      "critPercent": 0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Machine Gun",
+    "frame": "Adaptive",
+    "ammo": "Heavy",
+    "lookup": "Machine Gun_h_Adaptive",
+    "fireRate": {
+      "interburst": 4.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 41.5,
+      "crit": 58.18
+    },
+    "rpm": 450,
+    "optimal": {
+      "combo": "4c0b",
+      "crits": 4,
+      "bodies": 0,
+      "ttk": 0.4,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Machine Gun",
+    "frame": "Aggressive",
+    "ammo": "Heavy",
+    "lookup": "Machine Gun_h_Aggressive",
+    "fireRate": {
+      "interburst": 3.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 36.03,
+      "crit": 46.98
+    },
+    "rpm": 600,
+    "optimal": {
+      "combo": "5c0b",
+      "crits": 5,
+      "bodies": 0,
+      "ttk": 0.4,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 155,
+        "crits": 4,
+        "bodies": 1,
+        "combo": "4c1b"
+      }
+    ]
+  },
+  {
+    "type": "Machine Gun",
+    "frame": "Balanced Heat",
+    "ammo": "Heavy",
+    "lookup": "Machine Gun_h_Balanced Heat",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 25.53,
+      "crit": 33.29
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "7c0b",
+      "crits": 7,
+      "bodies": 0,
+      "ttk": 0.4,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 102,
+        "crits": 6,
+        "bodies": 1,
+        "combo": "6c1b"
+      },
+      {
+        "weaponStat": 174,
+        "crits": 5,
+        "bodies": 2,
+        "combo": "5c2b"
+      }
+    ]
+  },
+  {
+    "type": "Machine Gun",
+    "frame": "High-Impact",
+    "ammo": "Heavy",
+    "lookup": "Machine Gun_h_High-Impact",
+    "fireRate": {
+      "interburst": 5.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 47.49,
+      "crit": 68.44
+    },
+    "rpm": 360,
+    "optimal": {
+      "combo": "2c2b",
+      "crits": 2,
+      "bodies": 2,
+      "ttk": 0.5,
+      "critPercent": 0.5
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Machine Gun",
+    "frame": "Rapid Fire",
+    "ammo": "Heavy",
+    "lookup": "Machine Gun_h_Rapid Fire",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 25.53,
+      "crit": 33.29
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "7c0b",
+      "crits": 7,
+      "bodies": 0,
+      "ttk": 0.4,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 142,
+        "crits": 6,
+        "bodies": 1,
+        "combo": "6c1b"
+      }
+    ]
+  },
+  {
+    "type": "Machine Gun",
+    "frame": "Grand Overture",
+    "ammo": "Heavy",
+    "lookup": "Machine Gun_h_Grand Overture",
+    "fireRate": {
+      "interburst": 18.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 332.59,
+      "crit": 332.59
+    },
+    "rpm": 100,
+    "optimal": {
+      "combo": "0c1b",
+      "crits": 0,
+      "bodies": 1,
+      "ttk": 0.0,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sniper",
+    "frame": "Disruption Weapon",
+    "ammo": "Heavy",
+    "lookup": "Sniper_h_Disruption Weapon",
+    "fireRate": {
+      "interburst": 25.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 253.46,
+      "crit": 698.26
+    },
+    "rpm": 72,
+    "optimal": {
+      "combo": "0c1b",
+      "crits": 0,
+      "bodies": 1,
+      "ttk": 0.0,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Sniper",
+    "frame": "Whisper of the Worm",
+    "ammo": "Heavy",
+    "lookup": "Sniper_h_Whisper of the Worm",
+    "fireRate": {
+      "interburst": 25.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 169.06,
+      "crit": 591.71
+    },
+    "rpm": 72,
+    "optimal": {
+      "combo": "1c0b",
+      "crits": 1,
+      "bodies": 0,
+      "ttk": 0.0,
+      "critPercent": 1.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Trace",
+    "frame": "Microcosm",
+    "ammo": "Heavy",
+    "lookup": "Trace_h_Microcosm",
+    "fireRate": {
+      "interburst": 2.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 28.96,
+      "crit": 38.9
+    },
+    "rpm": 900,
+    "optimal": {
+      "combo": "6c0b",
+      "crits": 6,
+      "bodies": 0,
+      "ttk": 0.333,
+      "critPercent": 1.0
+    },
+    "breakpoints": [
+      {
+        "weaponStat": 159,
+        "crits": 5,
+        "bodies": 1,
+        "combo": "5c1b"
+      }
+    ]
+  },
+  {
+    "type": "Sidearm",
+    "frame": "Micro-Missile",
+    "ammo": "Special",
+    "lookup": "Sidearm_s_Micro-Missile",
+    "fireRate": {
+      "interburst": 18.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 158.37,
+      "crit": 0.0
+    },
+    "rpm": 100,
+    "optimal": {
+      "combo": "N/A",
+      "crits": 0,
+      "bodies": 0,
+      "ttk": 0,
+      "critPercent": 0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Glaive",
+    "frame": "Adaptive",
+    "ammo": "Special",
+    "lookup": "Glaive_s_Adaptive",
+    "fireRate": {
+      "interburst": 33.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 136.56,
+      "crit": 136.56
+    },
+    "rpm": 54,
+    "optimal": {
+      "combo": "0c2b",
+      "crits": 0,
+      "bodies": 2,
+      "ttk": 1.1,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Glaive",
+    "frame": "Aggressive",
+    "ammo": "Special",
+    "lookup": "Glaive_s_Aggressive",
+    "fireRate": {
+      "interburst": 40.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 147.52,
+      "crit": 147.52
+    },
+    "rpm": 45,
+    "optimal": {
+      "combo": "0c2b",
+      "crits": 0,
+      "bodies": 2,
+      "ttk": 1.333,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Glaive",
+    "frame": "Rapid Fire",
+    "ammo": "Special",
+    "lookup": "Glaive_s_Rapid Fire",
+    "fireRate": {
+      "interburst": 22.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 120.85,
+      "crit": 120.85
+    },
+    "rpm": 81,
+    "optimal": {
+      "combo": "0c2b",
+      "crits": 0,
+      "bodies": 2,
+      "ttk": 0.733,
+      "critPercent": 0.0
+    },
+    "breakpoints": []
+  },
+  {
+    "type": "Glaive",
+    "frame": "Melee",
+    "ammo": "Special",
+    "lookup": "Glaive_s_Melee",
+    "fireRate": {
+      "interburst": 14.0,
+      "intraburst": 0.0,
+      "subburst": 0.0
+    },
+    "baseDamage": {
+      "body": 0,
+      "crit": 0
+    },
+    "rpm": 128,
+    "optimal": {
+      "combo": "N/A",
+      "crits": 0,
+      "bodies": 0,
+      "ttk": 0,
+      "critPercent": 0
+    },
+    "breakpoints": []
+  }
+]
